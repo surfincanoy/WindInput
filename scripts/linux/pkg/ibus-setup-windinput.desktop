@@ -1,0 +1,13 @@
+[Desktop Entry]
+# GNOME 51 的「系统设置 → 键盘 → 输入源 → 首选项」查找
+# /usr/share/applications/ibus-setup-<引擎名>.desktop，而不是 IBus 组件里的 <setup>。
+Type=Application
+Name=清风输入法设置
+Name[en]=WindInput Setup
+Comment=配置清风输入法的方案、按键、外观与词库
+Comment[en]=Configure schemas, keys, appearance and dictionaries of WindInput
+Exec=/usr/lib/windinput/wind_setting
+Icon=windinput
+NoDisplay=true
+Terminal=false
+StartupNotify=true
